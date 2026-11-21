@@ -47,7 +47,7 @@ Steam has to be running. Select an install and press [b]Play[/b]. [b]Desktop sho
 [*]See which game version each mod was made for
 [/list]
 
-Mods with scripts need a mod loader in that copy: Keel or Anchor Chain, either one. A Clean copy has none, on purpose.
+Mods with scripts need the mod loader R.A.T.S. Keel in that copy. A Clean copy has none, on purpose.
 
 === SECTION: After a game update ===
 Steam updates only its own install. The list marks copies that are behind. Press [b]Update[/b] to refresh a copy's game files and keep its mods, missions, settings and saves.
