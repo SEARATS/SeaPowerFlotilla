@@ -23,7 +23,7 @@ It is an app, not a game mod. Each copy takes about 19 GB of disk.
 [*]Start [b]SeaPowerFlotilla.exe[/b] once. It moves to a safe place on your PC and offers a desktop shortcut. From then on, start it from there
 [/olist]
 
-Prefer a plain download? Get the zip from [url=https://github.com/struckl/SeaPowerFlotilla/releases/latest]GitHub[/url], unzip it to a folder that stays, and start the exe.
+Prefer a plain download? Get the zip from [url=https://github.com/SEARATS/SeaPowerFlotilla/releases/latest]GitHub[/url], unzip it to a folder that stays, and start the exe.
 
 Windows may say "unknown publisher": More info, then Run anyway. No admin rights needed. It needs .NET Framework 4.8, which every Windows 10 and 11 has.
 
@@ -63,6 +63,6 @@ Want to keep an older version? Don't press Update on that copy.
 [*]Copies are not synced to Steam Cloud
 [/list]
 
-Found a bug or have an idea? [url=https://hub.sewerlabs.dev/s/flotilla]The R.A.T.S. feedback board[/url]. Source: [url=https://github.com/struckl/SeaPowerFlotilla]GitHub[/url]. Not affiliated with Triassic Games or MicroProse.
+Found a bug or have an idea? [url=https://hub.sewerlabs.dev/s/flotilla]The R.A.T.S. feedback board[/url]. Source: [url=https://github.com/SEARATS/SeaPowerFlotilla]GitHub[/url]. Not affiliated with Triassic Games or MicroProse.
 
 [i]R.A.T.S. - Ratte's Assorted Tactical Systems[/i]
