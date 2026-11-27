@@ -56,7 +56,7 @@ It builds, runs the tests and writes `dist/SeaPowerFlotilla-<version>.zip`. `too
 |---|---|
 | `src/Flotilla` | The app |
 | `tests/Flotilla.Tests` | Offline tests |
-| `docs/` | `features.md`, `how-it-works.md`, the picture |
+| `docs/` | `features.md`, `how-it-works.md`, `releases.md` (how a release is made), the picture |
 | `workshop/` | Workshop page text and pictures |
 
 ## Credits and license
